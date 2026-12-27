@@ -1,9 +1,5 @@
 # 1-Axis Solar Tracker (STM32L4)
 
-![Solar Tracker Prototype](image_d737cf.jpg)
-
----
-
 ## English
 
 A single-axis solar tracker (up/down axis) based on an **STM32L4** microcontroller (e.g., Nucleo-L476RG / Nucleo-L432KC). The project uses 4 photoresistors (LDRs), proportional servo control, a **custom 3D-printed structure**, and deep sleep (**STOP Mode**) with **RTC** wake-up to minimize power consumption.
