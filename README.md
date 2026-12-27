@@ -44,7 +44,7 @@ A single-axis solar tracker (up/down axis) based on an **STM32L4** microcontroll
    * Check: **Use float with printf from newlib-nano (`-u _printf_float`)**
 
 ### Authors
-
+* **KarliosPL** - co-author
 * **Karolkks** – co-author
 * **jakubbnowakk80** – co-author
 
@@ -95,5 +95,6 @@ Jednoosiowy tracker słoneczny (oś góra/dół) oparty na mikrokontrolerze **ST
 
 ### Autorzy
 
+* **KarliosPL** - współautor
 * **Karolkks** – współautor
 * **jakubbnowakk80** – współautor
